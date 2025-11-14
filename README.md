@@ -95,14 +95,6 @@ http://localhost:8000
 Username: admin
 Password: admin123
 ```
-
----
-
-## 🌍 Demo / Deploy
-
-Jika Anda men-deploy (opsional), bagian ini bisa diisi:
-👉 *Tambahkan URL demo di sini jika sudah tersedia*
-
 ---
 
 ## 📸 Preview Tampilan Aplikasi

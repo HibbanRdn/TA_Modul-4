@@ -38,7 +38,6 @@ Membangun aplikasi web sederhana berbasis **PHP Native**, **TailwindCSS** untuk 
 * ⚙️ **PHP Native**
 * 🎨 **Tailwind CSS**
 * 📦 **JSON File Storage**
-* 🧭 **JavaScript (validasi & interaksi)**
 * 🐙 **Git & GitHub**
 
 ---
